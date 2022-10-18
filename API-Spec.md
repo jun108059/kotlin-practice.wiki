@@ -5,7 +5,7 @@
 
 ## 1-1. 이슈 목록 조회 API
 
-```http
+```shell
 GET {host}/api/v1/issues?status=TODO
 ```
 
@@ -17,8 +17,9 @@ GET {host}/api/v1/issues?status=TODO
 
 ## 1-3. Response
 
+`200 OK`
+
 ```json
-# 200 OK
 [
   {
     "id": 1,
